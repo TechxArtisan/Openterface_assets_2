@@ -13,6 +13,12 @@ Copy and paste these links into your markdown files:
 
 [icon-mail](https://assets2.openterface.com/images/icon/mail.svg)
 
+[icon-op-docs](https://assets2.openterface.com/images/icon/op-docs.svg)
+
+[icon-op-forum](https://assets2.openterface.com/images/icon/op-forum.svg)
+
+[icon-op-news](https://assets2.openterface.com/images/icon/op-news.svg)
+
 [icon-openterface](https://assets2.openterface.com/images/icon/openterface.svg)
 
 [icon-raspberry-pi](https://assets2.openterface.com/images/icon/raspberry-pi.svg)

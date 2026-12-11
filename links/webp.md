@@ -101,6 +101,12 @@ Copy and paste these links into your markdown files:
 
 [icon-clockwork](https://assets2.openterface.com/images/icon/clockwork.webp)
 
+[icon-op-docs](https://assets2.openterface.com/images/icon/op-docs.webp)
+
+[icon-op-forum](https://assets2.openterface.com/images/icon/op-forum.webp)
+
+[icon-op-news](https://assets2.openterface.com/images/icon/op-news.webp)
+
 [icon-txa-logo](https://assets2.openterface.com/images/icon/txa-logo.webp)
 
 [keychain-cord-2](https://assets2.openterface.com/images/keychain-cord-2.webp)
